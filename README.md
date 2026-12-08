@@ -1,8 +1,5 @@
-# MicroplanktonEcotaxa_Practice
-Planktoscope-segmented microplankton samples from Saltfjord, Norway, with EcoTaxa-ready TSV exports. Demonstration dataset for practising AI training and species identification toward AI-assisted characterization of microplankton species assemblage, abundance, and biomass in marine ecosystems. 
-<body>
 
-<h1> Microplankton Images Acquired with a Planktoscope for AI-Assisted Identification and Community Analysis</h1>
+<h1> Microplankton images acquired with a Planktoscope for AI-assisted identification and community analysis</h1>
 <p class="subtitle">Demo materials — <em>AI Applications in Marine Science</em></p>
 <p class="author">L. Ribas-Deulofeu — Nord University, Norway</p>
 
@@ -29,7 +26,7 @@ under the same licence.
 
 <p>This repository contains demo materials for practising building AI classifier for microplankton taxa identification, community description, and biodiversity metrics calculation using real split plankton net (20µm mesh, 0-50 m depth) samples from Saltfjord, Norway.<p>
 
-<p>The dataset consists of 4 samples (~40,000 images) collected between May and December 2025. Each sample contains segmented  images (20-200 µm) and associated morphological feature tables, ready for upload to EcoTaxa (.tsv).<p>
+<p>The dataset consists of 4 samples (~40,000 images) collected between May and December 2025 and processed using a PlanktoScope. Each sample contains segmented images (20-200 µm) and associated morphological feature tables, ready for upload to EcoTaxa (.tsv).<p>
 
 <blockquote> These are demo materials for you to practise building your own classifier.</blockquote>
 
